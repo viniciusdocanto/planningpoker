@@ -4,6 +4,14 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* O preflight do Tailwind 4 removeu o cursor pointer padrao dos botoes.
+   Restaura para todo elemento clicavel (botao, link e role=button). */
+button,
+a,
+[role="button"] {
+    cursor: pointer;
+}
+
 @theme {
     --color-noir: #000000;
 }
