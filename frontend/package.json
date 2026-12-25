@@ -16,7 +16,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "vue": "^3.5.25",
+    "vue": "^3.5.48",
     "vue-i18n": "^11.2.8",
     "vue-router": "^5.6.0"
   },
